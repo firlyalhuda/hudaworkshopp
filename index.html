@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Huda Workshop - Workshop desain grafis untuk mengembangkan kreativitas dan kemampuan desain.">
+    <title>Huda Workshop | Beranda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">H</span>
+                <span>Huda<span class="brand-light">Workshop.</span></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Beranda</a>
+                <a href="event.html">Workshop</a>
+                <a href="pendaftaran.html#riwayat">Riwayat</a>
+                <a href="pendaftaran.html" class="nav-cta">Daftar Sekarang ↗</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="eyebrow"><span class="live-dot"></span> Ruang belajar kreatif untuk semua</span>
+                    <h1>Ubah ide jadi<br><span class="gradient-text">karya visual.</span></h1>
+                    <p>
+                        Kembangkan kemampuan desain grafismu bersama mentor
+                        berpengalaman. Belajar, bereksperimen, dan ciptakan
+                        karya yang punya cerita.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="event.html" class="btn btn-primary">Jelajahi Workshop <span>↗</span></a>
+                        <a href="#workshop" class="btn btn-outline">Lihat Kegiatan</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div><strong>100+</strong><span>Peserta kreatif</span></div>
+                        <div><strong>6</strong><span>Workshop tersedia</span></div>
+                        <div><strong>4.9/5</strong><span>Rating peserta</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-glow"></div>
+                    <div class="design-board">
+                        <div class="board-top">
+                            <span>CREATIVE LAB / 2026</span>
+                            <span class="board-status">● OPEN</span>
+                        </div>
+                        <div class="poster-art">
+                            <span class="poster-small">DESIGN<br>YOUR<br>FUTURE</span>
+                            <span class="poster-shape shape-one"></span>
+                            <span class="poster-shape shape-two"></span>
+                            <span class="poster-shape shape-three"></span>
+                            <span class="poster-caption">MAKE IT<br>MATTER.</span>
+                        </div>
+                        <div class="board-bottom">
+                            <span>CREATIVITY IS A SKILL</span>
+                            <span>HW—026</span>
+                        </div>
+                    </div>
+                    <div class="floating-tag tag-top">✦ Creative thinking</div>
+                    <div class="floating-tag tag-bottom">✎ Design in progress</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark" id="workshop">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">PILIH KELASMU</span>
+                        <h2>Temukan workshop<br>yang <span class="gradient-text">tepat untukmu.</span></h2>
+                    </div>
+                    <a href="event.html" class="text-link">Lihat semua workshop ↗</a>
+                </div>
+
+                <div class="search-wrap">
+                    <span>⌕</span>
+                    <input type="search" id="searchWorkshop" placeholder="Cari workshop desain..." aria-label="Cari workshop">
+                    <span class="search-hint">Ketik nama workshop</span>
+                </div>
+
+                <div class="workshop-grid" id="workshopList">
+                    <!-- Card workshop dibuat melalui JavaScript -->
+                </div>
+                <p id="searchMessage" class="empty-message hidden">Workshop tidak ditemukan. Coba kata kunci lain.</p>
+            </div>
+        </section>
+
+        <section class="section benefits-section">
+            <div class="container">
+                <div class="section-heading centered">
+                    <span class="eyebrow">KENAPA HUDA WORKSHOP?</span>
+                    <h2>Belajar desain dengan<br><span class="gradient-text">cara yang berbeda.</span></h2>
+                    <p>Bukan sekadar teori. Saatnya mengubah rasa ingin tahu menjadi kemampuan nyata.</p>
+                </div>
+
+                <div class="benefit-grid">
+                    <article class="benefit-card">
+                        <div class="benefit-icon">✦</div>
+                        <h3>Mentor Berpengalaman</h3>
+                        <p>Belajar langsung dari praktisi kreatif yang memahami kebutuhan industri desain.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-icon">◈</div>
+                        <h3>Praktik Langsung</h3>
+                        <p>Kerjakan proyek desain nyata dan bawa pulang hasil karyamu sendiri.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-icon">⌘</div>
+                        <h3>Komunitas Kreatif</h3>
+                        <p>Temukan teman baru, bertukar ide, dan kembangkan jaringan kreatifmu.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section schedule-section">
+            <div class="container schedule-layout">
+                <div>
+                    <span class="eyebrow">CATAT TANGGALNYA</span>
+                    <h2>Jadwal workshop<br><span class="gradient-text">terdekat.</span></h2>
+                    <p class="section-description">Pilih waktu yang cocok dan mulai perjalanan kreatifmu bersama kami.</p>
+                    <a href="event.html" class="btn btn-primary">Lihat Detail Workshop ↗</a>
+                </div>
+                <div class="schedule-list" id="homeSchedule">
+                    <!-- Jadwal dibuat melalui JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">H</span>
+                <span>Huda<span class="brand-light">Workshop.</span></span>
+            </a>
+            <p>Tempat ide kreatif bertemu dengan karya nyata.</p>
+            <div class="footer-links">
+                <a href="index.html">Beranda</a>
+                <a href="event.html">Workshop</a>
+                <a href="pendaftaran.html">Pendaftaran</a>
+            </div>
+            <span class="copyright">© 2026 Huda Workshop.</span>
+        </div>
+    </footer>
+</body>
+</html>

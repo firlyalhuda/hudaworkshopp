@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran & E-Ticket | Huda Workshop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">H</span>
+                <span>Huda<span class="brand-light">Workshop.</span></span>
+            </a>
+            <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="event.html">Workshop</a>
+                <a href="#riwayat">Riwayat</a>
+                <a href="pendaftaran.html" class="nav-cta active">Pendaftaran</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <div class="breadcrumbs"><a href="index.html">Beranda</a><span>/</span> Pendaftaran</div>
+                <span class="eyebrow">AMANKAN TEMPATMU</span>
+                <h1>Satu langkah menuju<br><span class="gradient-text">karya hebat.</span></h1>
+                <p>Lengkapi data peserta dan pilih tiket workshop yang kamu inginkan.</p>
+            </div>
+        </section>
+
+        <section class="section section-dark">
+            <div class="container">
+                <div class="registration-layout">
+                    <div class="form-panel">
+                        <div class="panel-heading">
+                            <span class="eyebrow">FORMULIR PESERTA</span>
+                            <h2>Data pendaftaran</h2>
+                            <p>Pastikan data yang kamu masukkan sudah benar.</p>
+                        </div>
+
+                        <form id="registrationForm" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group full-width">
+                                    <label for="fullName">Nama lengkap <span>*</span></label>
+                                    <input type="text" id="fullName" name="fullName" placeholder="Masukkan nama lengkap" autocomplete="name" required minlength="3">
+                                    <small class="field-error" id="nameError"></small>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email aktif <span>*</span></label>
+                                    <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+                                    <small class="field-error" id="emailError"></small>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="whatsapp">Nomor WhatsApp <span>*</span></label>
+                                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="08xxxxxxxxxx" autocomplete="tel" required>
+                                    <small class="field-error" id="whatsappError"></small>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="workshopSelect">Pilih workshop <span>*</span></label>
+                                    <select id="workshopSelect" name="workshop" required>
+                                        <option value="">Memuat workshop...</option>
+                                    </select>
+                                    <small class="field-error" id="workshopError"></small>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="ticketCategory">Kategori tiket <span>*</span></label>
+                                    <select id="ticketCategory" name="ticketCategory" required>
+                                        <option value="regular">Regular — Rp150.000</option>
+                                        <option value="vip">VIP — Rp250.000</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="ticketQuantity">Jumlah tiket <span>*</span></label>
+                                    <select id="ticketQuantity" name="ticketQuantity" required>
+                                        <option value="1">1 tiket</option>
+                                        <option value="2">2 tiket</option>
+                                        <option value="3">3 tiket</option>
+                                        <option value="4">4 tiket</option>
+                                        <option value="5">5 tiket</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="price-summary">
+                                <div><span>Harga per tiket</span><strong id="unitPrice">Rp150.000</strong></div>
+                                <div><span>Jumlah tiket</span><strong id="quantityText">1 tiket</strong></div>
+                                <div class="summary-total"><span>Total pembayaran</span><strong id="totalPrice">Rp150.000</strong></div>
+                            </div>
+
+                            <label class="consent-check">
+                                <input type="checkbox" id="agreeTerms" required>
+                                <span>Saya memastikan data pendaftaran yang diisi sudah benar.</span>
+                            </label>
+                            <small class="field-error" id="termsError"></small>
+
+                            <button type="submit" class="btn btn-primary btn-full submit-btn">
+                                Periksa Pendaftaran <span>↗</span>
+                            </button>
+                            <p class="secure-note">▣ Data pendaftaran disimpan secara lokal di browser ini.</p>
+                        </form>
+                    </div>
+
+                    <aside class="registration-aside">
+                        <div class="aside-card">
+                            <span class="eyebrow">INFORMASI TIKET</span>
+                            <h3>Pengalaman kreatif menantimu.</h3>
+                            <p>Setelah pendaftaran berhasil, kamu akan mendapatkan e-ticket sebagai bukti keikutsertaan.</p>
+                            <div class="ticket-perks">
+                                <div><span>✓</span> Akses workshop sesuai pilihan</div>
+                                <div><span>✓</span> Materi pembelajaran digital</div>
+                                <div><span>✓</span> Sertifikat keikutsertaan</div>
+                                <div><span>✓</span> E-ticket dengan nomor unik</div>
+                            </div>
+                            <a href="event.html" class="text-link">Lihat detail workshop ↗</a>
+                        </div>
+                        <div class="aside-help">
+                            <span>?</span>
+                            <div><strong>Butuh bantuan?</strong><p>Pastikan email dan nomor WhatsApp aktif agar informasi kegiatan mudah kamu akses.</p></div>
+                        </div>
+                    </aside>
+                </div>
+
+                <section class="ticket-result hidden" id="ticketResult" aria-live="polite">
+                    <div class="result-heading">
+                        <span class="success-icon">✓</span>
+                        <span class="eyebrow">PENDAFTARAN BERHASIL</span>
+                        <h2>Tiketmu sudah siap!</h2>
+                        <p>Simpan atau cetak e-ticket berikut sebagai bukti pendaftaran.</p>
+                    </div>
+                    <div id="ticketOutput"></div>
+                    <div class="ticket-actions">
+                        <button type="button" class="btn btn-primary" id="printTicket">Cetak E-Ticket ⎙</button>
+                        <button type="button" class="btn btn-outline" id="newRegistration">Pendaftaran Baru</button>
+                    </div>
+                </section>
+
+                <section class="history-section" id="riwayat">
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">DATA PESERTA</span>
+                            <h2>Riwayat <span class="gradient-text">pendaftaran.</span></h2>
+                            <p>Daftar pendaftaran yang tersimpan di browser ini.</p>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-small" id="clearHistory">Hapus Riwayat</button>
+                    </div>
+                    <div class="history-list" id="historyList"></div>
+                    <p id="historyEmpty" class="empty-message">Belum ada riwayat pendaftaran.</p>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="index.html" class="brand"><span class="brand-icon">H</span><span>Huda<span class="brand-light">Workshop.</span></span></a>
+            <p>Tempat ide kreatif bertemu dengan karya nyata.</p>
+            <div class="footer-links"><a href="index.html">Beranda</a><a href="event.html">Workshop</a><a href="pendaftaran.html">Pendaftaran</a></div>
+            <span class="copyright">© 2026 Huda Workshop. Dibuat untuk para kreator.</span>
+        </div>
+    </footer>
+
+    <!-- MODAL KONFIRMASI PENDAFTARAN -->
+<div class="modal-overlay" id="confirmationModal" aria-hidden="true">
+
+    <div class="confirmation-modal" role="dialog" aria-modal="true"
+        aria-labelledby="modalTitle">
+
+        <div class="modal-header">
+            <div class="modal-icon">
+                <span>✦</span>
+            </div>
+
+            <button type="button" class="modal-close" id="closeModal"
+                aria-label="Tutup modal">
+                &times;
+            </button>
+        </div>
+
+        <div class="modal-heading">
+            <span class="modal-eyebrow">Huda Workshop</span>
+
+            <h2 id="modalTitle">
+                Siap untuk<br>
+                <span>mulai berkarya?</span>
+            </h2>
+
+            <p>
+                Periksa kembali detail pendaftaranmu sebelum melanjutkan.
+            </p>
+        </div>
+
+        <div class="modal-divider"></div>
+
+        <div class="modal-participant">
+            <div class="participant-avatar" id="modalAvatar">F</div>
+
+            <div class="participant-info">
+                <span>Peserta workshop</span>
+                <strong id="modalName">Nama Peserta</strong>
+                <small id="modalEmail">email@example.com</small>
+            </div>
+
+            <span class="modal-badge">● Regular</span>
+        </div>
+
+        <div class="modal-workshop">
+            <div class="modal-workshop-icon">✦</div>
+
+            <div class="modal-workshop-info">
+                <span>Workshop pilihanmu</span>
+                <h3 id="modalWorkshop">Graphic Design Fundamentals</h3>
+
+                <div class="modal-workshop-meta">
+                    <span>◷ <span id="modalDate">20 Desember 2026</span></span>
+                    <span>▣ <span id="modalQuantity">1 tiket</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-price-box">
+            <div class="modal-price-detail">
+                <span id="modalCategory">Tiket Regular</span>
+                <span id="modalUnitPrice">Rp150.000</span>
+            </div>
+
+            <div class="modal-price-detail">
+                <span>Jumlah tiket</span>
+                <span id="modalPriceQuantity">1 tiket</span>
+            </div>
+
+            <div class="modal-price-total">
+                <div>
+                    <span>Total pembayaran</span>
+                    <small>Harga sudah termasuk seluruh tiket</small>
+                </div>
+
+                <strong id="modalTotal">Rp150.000</strong>
+            </div>
+        </div>
+
+        <div class="modal-note">
+            <span>ⓘ</span>
+            <p>
+                Dengan melanjutkan, kamu menyetujui data pendaftaran
+                yang telah diisi. E-ticket akan dibuat setelah konfirmasi.
+            </p>
+        </div>
+
+        <div class="modal-actions">
+            <button type="button" class="modal-btn-secondary" id="cancelModal">
+                Kembali
+            </button>
+
+            <button type="button" class="modal-btn-primary" id="confirmRegistration">
+                <span>Konfirmasi Pendaftaran</span>
+                <span>↗</span>
+            </button>
+        </div>
+
+        <div class="modal-footer">
+            <span>HUDA WORKSHOP</span>
+            <span>CREATIVE LEARNING EXPERIENCE</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- MODAL HAPUS RIWAYAT -->
+<div class="modal-overlay" id="deleteModal" aria-hidden="true">
+
+    <div class="delete-modal" role="dialog" aria-modal="true"
+        aria-labelledby="deleteModalTitle">
+
+        <div class="delete-modal-header">
+            <div class="delete-modal-icon">
+                <span>!</span>
+            </div>
+
+            <button type="button" class="delete-modal-close"
+                id="closeDeleteModal" aria-label="Tutup modal">
+                &times;
+            </button>
+        </div>
+
+        <span class="delete-modal-eyebrow">Huda Workshop</span>
+
+        <h2 id="deleteModalTitle">
+            Hapus seluruh<br>
+            <span>riwayat pendaftaran?</span>
+        </h2>
+
+        <p class="delete-modal-description">
+            Kamu yakin ingin menghapus seluruh riwayat pendaftaran
+            dari browser ini?
+        </p>
+
+        <div class="delete-warning">
+            <span>⚠</span>
+            <p>
+                Tindakan ini tidak dapat dibatalkan. Semua riwayat
+                pendaftaran yang tersimpan di browser ini akan dihapus.
+            </p>
+        </div>
+
+        <div class="delete-modal-actions">
+            <button type="button" class="delete-btn-cancel"
+                id="cancelDeleteModal">
+                Batal
+            </button>
+
+            <button type="button" class="delete-btn-confirm"
+                id="confirmDeleteHistory">
+                <span>Hapus Riwayat</span>
+                <span>↗</span>
+            </button>
+        </div>
+
+        <div class="delete-modal-footer">
+            <span>HUDA WORKSHOP</span>
+            <span>CREATIVE LEARNING EXPERIENCE</span>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>

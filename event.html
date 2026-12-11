@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Workshop | Huda Workshop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">H</span>
+                <span>Huda<span class="brand-light">Workshop.</span></span>
+            </a>
+            <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="event.html" class="active">Workshop</a>
+                <a href="pendaftaran.html#riwayat">Riwayat</a>
+                <a href="pendaftaran.html" class="nav-cta">Daftar Sekarang ↗</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <div class="breadcrumbs"><a href="index.html">Beranda</a><span>/</span> Detail Workshop</div>
+                <span class="eyebrow">WORKSHOP DESAIN GRAFIS</span>
+                <h1>Belajar. Berkarya.<br><span class="gradient-text">Jadi kreator.</span></h1>
+                <p>Temukan workshop yang sesuai dengan minat dan perjalanan kreatifmu.</p>
+            </div>
+        </section>
+
+        <section class="section section-dark">
+            <div class="container">
+                <div class="event-layout">
+                    <div class="event-main">
+                        <div class="event-cover">
+                            <div class="cover-label">HUDA WORKSHOP / CREATIVE CLASS</div>
+                            <div class="cover-art">
+                                <span class="cover-word">DESIGN<br>WITH<br>PURPOSE.</span>
+                                <span class="cover-circle"></span>
+                                <span class="cover-square"></span>
+                                <span class="cover-star">✳</span>
+                            </div>
+                        </div>
+
+                        <div class="event-description">
+                            <span class="eyebrow">TENTANG WORKSHOP</span>
+                            <h2>Ruang untuk ide-ide hebatmu.</h2>
+                            <p>
+                                Workshop desain grafis ini dirancang untuk pemula maupun
+                                kreator yang ingin mengembangkan kemampuan visual.
+                                Kamu akan mempelajari prinsip desain, penggunaan warna,
+                                tipografi, hingga proses membuat karya yang siap
+                                dipresentasikan.
+                            </p>
+                            <p>
+                                Setiap sesi menggabungkan penjelasan singkat, demonstrasi
+                                mentor, dan praktik langsung. Kamu akan pulang dengan
+                                pengalaman baru, karya desain, serta sertifikat keikutsertaan.
+                            </p>
+                        </div>
+
+                        <div class="event-description">
+                            <span class="eyebrow">MATERI PEMBELAJARAN</span>
+                            <h2>Apa yang akan kamu pelajari?</h2>
+                            <div class="material-list">
+                                <div><span>01</span><div><strong>Dasar Desain Grafis</strong><p>Prinsip komposisi, keseimbangan, dan hierarki visual.</p></div></div>
+                                <div><span>02</span><div><strong>Warna dan Tipografi</strong><p>Memilih kombinasi warna dan font yang tepat.</p></div></div>
+                                <div><span>03</span><div><strong>Praktik Desain Poster</strong><p>Membuat poster kreatif dari konsep hingga hasil akhir.</p></div></div>
+                                <div><span>04</span><div><strong>Review dan Presentasi</strong><p>Mempresentasikan karya dan menerima masukan dari mentor.</p></div></div>
+                            </div>
+                        </div>
+
+                        <div class="event-description">
+                            <span class="eyebrow">SUSUNAN ACARA</span>
+                            <h2>Jadwal kegiatan.</h2>
+                            <div class="timeline" id="eventTimeline">
+                                <!-- Timeline dibuat melalui JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="event-sidebar">
+                        <div class="booking-card">
+                            <span class="eyebrow">PENDAFTARAN</span>
+                            <h3>Siap mulai berkarya?</h3>
+                            <p>Pilih workshop dan amankan tempatmu sekarang.</p>
+                            <div class="booking-price">
+                                <span>Mulai dari</span>
+                                <strong id="startingPrice">Rp150.000</strong>
+                            </div>
+                            <a href="pendaftaran.html" class="btn btn-primary btn-full">Daftar Workshop ↗</a>
+                            <div class="booking-info">
+                                <div><span>◷</span><div><small>Tanggal</small><strong>20 Desember 2026</strong></div></div>
+                                <div><span>◷</span><div><small>Waktu</small><strong>09.00 – 15.00 WIB</strong></div></div>
+                                <div><span>⌖</span><div><small>Lokasi</small><strong>Creative Space, Jakarta</strong></div></div>
+                                <div><span>♙</span><div><small>Kuota peserta</small><strong>30 peserta / kelas</strong></div></div>
+                            </div>
+                            <div class="mentor-box">
+                                <div class="mentor-avatar">HW</div>
+                                <div><small>Mentor workshop</small><strong>Huda Creative Team</strong><span>Graphic Designer & Educator</span></div>
+                            </div>
+                        </div>
+                        <div class="sidebar-note">
+                            <span>✦</span>
+                            <p>Peserta mendapatkan e-ticket, materi workshop, dan sertifikat digital.</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="index.html" class="brand"><span class="brand-icon">H</span><span>Huda<span class="brand-light">Workshop.</span></span></a>
+            <p>Tempat ide kreatif bertemu dengan karya nyata.</p>
+            <div class="footer-links"><a href="index.html">Beranda</a><a href="event.html">Workshop</a><a href="pendaftaran.html">Pendaftaran</a></div>
+            <span class="copyright">© 2026 Huda Workshop. Dibuat untuk para kreator.</span>
+        </div>
+    </footer>
+</body>
+</html>
